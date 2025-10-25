@@ -6,7 +6,7 @@
   ==================================================================
 -->
 
-## 10/25/2025 - Started Modelling out basic components  
+## 10/25/2025 6 PM - Started Modelling out basic components  
 
 I started the project by Modelling out the basic components i need (i found a model for the fan on grabcad)
 
@@ -17,5 +17,19 @@ I used digital calipers to get measurements for the sizes of the components
 
 Ive also started to put together something to hold the USB type C port that im using for power in
 ![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTQ4OCwicHVyIjoiYmxvYl9pZCJ9fQ==--6788f51a82beb65a74ef9e18e4e1ee14399b3def/image.png)
+  
+
+## 10/25/2025 8 PM - Tested the USB-C port mount, sucess  
+
+Printed out the USB C port holder to test it
+![20251025_192906 (1)](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTUxMywicHVyIjoiYmxvYl9pZCJ9fQ==--901a1418c8e8ab5017faf681d23a45ec0d7c02db/20251025_192906%20(1).jpg)
+
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTUxNCwicHVyIjoiYmxvYl9pZCJ9fQ==--d65d83ad532adac3012a98c3dab5af3874f5e0db/image.png)
+
+works perfectly, the idea of clamping it from the top and having the top bit flex a bit to hold it works well. It doesnt wiggle left or right because of the bits supporting it
+
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTUxNSwicHVyIjoiYmxvYl9pZCJ9fQ==--6ebcbdc44dc827b0ec4aee22197de11982930e95/image.png)
+
+im quite happy with it
   
 
